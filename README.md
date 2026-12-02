@@ -8,7 +8,7 @@
 
 ## 👨‍💻 Sobre el desarrollador
 
-Mi nombre es **Jorge Luis Yuqui Merchan**, estudiante de Ingeniería en Ciencias de Datos e Inteligencia Artificial en la Escuela Superior Politécnica del Litoral (ESPOL).
+Mi nombre es **Jorge Luis Yuqui Merchan**, estudiante de Ingeniería en Ciencias de Datos e Inteligencia Artificial.
 
 Actualmente me encuentro fortaleciendo mis conocimientos en programación, especialmente en Java y el paradigma de Programación Orientada a Objetos (POO).
 
@@ -98,7 +98,5 @@ También representa uno de mis primeros pasos en la construcción de un portafol
 **Estado del proyecto:** 🟡 En desarrollo
 
 **Desarrollador:** Jorge Luis Yuqui Merchan
-
-**Institución:** ESPOL - FIEC
 
 *Aprender, construir, equivocarse y mejorar: cada proyecto es una oportunidad para avanzar.*
