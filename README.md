@@ -14,29 +14,57 @@ Actualmente me encuentro fortaleciendo mis conocimientos en programación, espec
 
 Este proyecto nace como una iniciativa personal para llevar los conocimientos adquiridos durante mi formación académica a un entorno práctico, desarrollando una herramienta que represente una necesidad real dentro de las empresas.
 
+## 🏢 Sobre la empresa: INDUSTRIAS NOVATEK
+
+INDUSTRIAS NOVATEK es una empresa ficticia dedicada a la fabricación de componentes y productos metálicos utilizados en diferentes actividades industriales.
+
+Para desarrollar sus operaciones, la empresa necesita almacenar y administrar diferentes recursos, como materias primas, herramientas y repuestos utilizados en sus procesos de producción.
+
+La empresa cuenta con un único almacén, cuya administración está a cargo de un encargado responsable de controlar las existencias y registrar los movimientos de los materiales.
+
+## ⚠️ Problema identificado
+
+Actualmente, la empresa lleva el control de sus existencias mediante registros manuales y hojas de cálculo que no siempre están actualizados.
+
+Esta situación dificulta conocer las cantidades reales disponibles, identificar cuándo se realizaron determinados movimientos y consultar el historial de los materiales.
+
+Entre las principales dificultades se encuentran:
+
+- Desconocimiento de las cantidades disponibles.
+- Dificultades para controlar las entradas y salidas.
+- Falta de organización en los registros.
+- Problemas para identificar quién recibió determinados materiales.
+- Dificultad para consultar movimientos anteriores.
+
 ## 🎯 Objetivo del proyecto
 
-Desarrollar un Sistema de Control de Inventario Industrial que permita administrar los materiales, productos y herramientas de una empresa, facilitando el registro de existencias, entradas, salidas y movimientos del inventario.
+Desarrollar un Sistema de Control de Inventario Industrial que permita administrar los materiales, herramientas y repuestos de INDUSTRIAS NOVATEK, facilitando el registro de productos, el control de existencias y el seguimiento de sus movimientos.
 
 El propósito principal es aplicar y reforzar los conocimientos que estoy adquiriendo en Programación Orientada a Objetos, mientras gano experiencia en el desarrollo de soluciones informáticas orientadas a resolver problemas empresariales.
 
 Más que completar un ejercicio académico, busco construir un proyecto funcional, comprender cómo se estructura un sistema desde cero y desarrollar habilidades que me permitan crear soluciones tecnológicas de mayor complejidad en el futuro.
 
-## 🏢 ¿Qué problema busca resolver?
+## ⚙️ ¿Cómo funcionará el sistema?
 
-En muchas empresas, especialmente aquellas que trabajan con materiales, herramientas y productos físicos, mantener un control organizado del inventario es fundamental.
+El programa será utilizado por un único encargado de almacén, quien podrá administrar los productos y controlar las operaciones realizadas.
 
-Una gestión inadecuada puede ocasionar:
+El sistema permitirá:
 
-- Desconocimiento de las cantidades disponibles.
-- Pérdida o falta de registro de materiales.
-- Dificultades para identificar entradas y salidas.
-- Problemas al detectar productos agotados.
-- Información desorganizada sobre los movimientos del inventario.
+1. Registrar materias primas, herramientas y repuestos.
+2. Consultar los productos disponibles.
+3. Modificar la información de los productos.
+4. Marcar productos como inactivos cuando ya no se utilicen.
+5. Registrar entradas de materiales.
+6. Registrar salidas de materiales.
+7. Evitar salidas superiores a las existencias disponibles.
+8. Registrar quién recibe los materiales.
+9. Administrar información de proveedores.
+10. Consultar el historial de movimientos.
+11. Generar informes y consultar información del inventario.
 
-Este proyecto busca ofrecer una alternativa sencilla para organizar esta información y facilitar su consulta.
+Cada producto tendrá un código único y una unidad de medida correspondiente, como unidades, kilogramos, litros o metros.
 
-## ⚙️ Herramientas y tecnologías
+## 🛠️ Herramientas y tecnologías
 
 | Herramienta | Utilización |
 |---|---|
@@ -44,11 +72,11 @@ Este proyecto busca ofrecer una alternativa sencilla para organizar esta informa
 | Apache NetBeans | Entorno de desarrollo |
 | Git | Control de versiones |
 | GitHub | Almacenamiento y documentación del proyecto |
-| Archivos de texto (.txt) | Almacenamiento de información |
+| Archivos de texto (.txt) | Persistencia de información e informes |
 
-## 📚 Conocimientos que se ponen en práctica
+## 📚 Conocimientos aplicados
 
-Este proyecto permitirá aplicar y reforzar los siguientes temas:
+Durante el desarrollo se pondrán en práctica los siguientes temas:
 
 **Programación Orientada a Objetos**
 - Creación de clases y objetos.
@@ -57,33 +85,25 @@ Este proyecto permitirá aplicar y reforzar los siguientes temas:
 - Herencia y polimorfismo.
 - Clases abstractas e interfaces.
 - Sobrecarga y sobrescritura de métodos.
+- Métodos `equals()`, `hashCode()` y `toString()`.
 
 **Colecciones y procesamiento de información**
-- ArrayList.
-- Clases Wrapper.
+- ArrayList y clases Wrapper.
 - Expresiones Lambda.
 - API Stream para filtrar y procesar información.
 
 **Manejo de archivos y excepciones**
 - Lectura y escritura de archivos de texto.
+- Uso de FileWriter, BufferedWriter, FileReader y BufferedReader.
 - Conservación de información entre ejecuciones.
 - Manejo de excepciones mediante try-catch-finally.
 - Validación de datos y excepciones personalizadas.
 
-## 🚀 Funcionalidades previstas
+## 📈 Alcance y evolución
 
-El sistema se desarrollará progresivamente y tendrá como principales funcionalidades:
+El proyecto se desarrollará progresivamente, comenzando con una aplicación de consola que permita administrar el inventario mediante las funcionalidades descritas.
 
-1. Registrar materiales, productos y herramientas.
-2. Consultar los elementos disponibles en el inventario.
-3. Actualizar información de los productos.
-4. Registrar entradas de materiales.
-5. Registrar salidas de materiales.
-6. Consultar el historial de movimientos.
-7. Identificar productos con existencias bajas.
-8. Generar resúmenes del estado del inventario.
-
-*Las funcionalidades se implementarán gradualmente durante el desarrollo.*
+En futuras versiones se podrán incorporar nuevas herramientas y tecnologías para ampliar sus capacidades, como la integración de bases de datos y funcionalidades orientadas al análisis de información.
 
 ## 🎓 Propósito de aprendizaje
 
