@@ -113,6 +113,13 @@ Mi intención es aprender a diseñar, estructurar y desarrollar sistemas que pue
 
 También representa uno de mis primeros pasos en la construcción de un portafolio de proyectos relacionados con mi formación profesional.
 
+## Diagrama de clases
+
+El siguiente diagrama representa la estructura del sistema, incluyendo sus clases, atributos, métodos y relaciones.
+
+![Diagrama de clases del Sistema de Control de Inventario Industrial](docs/diagrama-clases.png)
+
+**Versión PDF:** [Consultar o descargar el diagrama de clases](docs/diagrama-clases.pdf)
 ---
 
 **Estado del proyecto:** 🟡 En desarrollo
