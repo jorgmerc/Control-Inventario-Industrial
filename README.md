@@ -117,9 +117,9 @@ También representa uno de mis primeros pasos en la construcción de un portafol
 
 El siguiente diagrama representa la estructura del sistema, incluyendo sus clases, atributos, métodos y relaciones.
 
-![Diagrama de clases del Sistema de Control de Inventario Industrial](docs/diagrama-clases.png)
+![Diagrama de clases del Sistema de Control de Inventario Industrial](docs/diagrama_clases.png)
 
-**Versión PDF:** [Consultar o descargar el diagrama de clases](docs/diagrama-clases.pdf)
+**Versión PDF:** [Consultar o descargar el diagrama de clases](docs/diagrama_clases.pdf)
 ---
 
 **Estado del proyecto:** 🟡 En desarrollo
